@@ -1,1 +1,1 @@
-Welcome to the AlgoITso wiki!
+AlgoITso 위키 페이지
