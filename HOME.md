@@ -1,4 +1,3 @@
 # AlgoITso Team Repository Wiki Page
-## 각 목차에 대하여
-- 참고자료 (URL)
-    - 참고한 자료에 대한 URL 주소를 기록
+- Who are we? : 조원 소개
+- 졸업작품 (프로젝트 명 미정) : 프로젝트에 사용 된 기술, 참고자료 등 기록
