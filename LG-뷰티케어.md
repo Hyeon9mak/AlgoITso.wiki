@@ -57,6 +57,10 @@
 - Java : Android Application 작성
 - xml : Android Application 작성
 
+## 결과
+### LG beautycare by algoITso youtube link  
+https://youtu.be/TZKQ7MJnQmQ
+
 ## 참고자료 (URL)
 - [RISS 피부 유/수분 검색](http://www.riss.kr/search/Search.do?isDetailSearch=N&searchGubun=true&viewYn=OP&queryText=&strQuery=%EC%84%9C%EA%B2%BD%EB%8C%80%ED%95%99%EA%B5%90+%EC%9C%A0%EB%B6%84&exQuery=&exQueryText=&order=&onHanja=&strSort=&p_year1=&p_year2=&iStartCount=0&orderBy=&fsearchMethod=search&sflag=1&isFDetailSearch=N&pageNumber=1&resultKeyword=&fsearchSort=&fsearchOrder=&limiterList=&limiterListText=&facetList=&facetListText=&fsearchDB=&icate=bib_t&colName=bib_t&pageScale=10&query=%ED%94%BC%EB%B6%80+%EC%9C%A0%E2%80%A4%EC%88%98%EB%B6%84)
 
